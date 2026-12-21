@@ -13,7 +13,6 @@ Which topics and strands should teachers prioritise in revision, and does that d
 - Two mock papers, 80 marks each, split into 56 question parts in total.
 - Marks for 218 students in 8 classes at a UK secondary school.
 - **Anonymisation:** names and exam numbers were removed, classes were relabelled A–H, and student order was shuffled. This repository contains **aggregates only** (totals by question, topic, strand and class). No student-level data is included.
-- [Add if you obtain it: Shared with the school's permission.]
 
 ## The method
 
