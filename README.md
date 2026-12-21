@@ -50,7 +50,7 @@ Which topics and strands should teachers prioritise in revision, and does that d
 
 ## Tools
 
-Excel (formulas, conditional formatting, charts). [Add SQL or Power BI links here once built.]
+Excel (formulas, conditional formatting, charts).
 
 ---
 
